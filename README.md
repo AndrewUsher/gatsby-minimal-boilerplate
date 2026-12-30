@@ -32,3 +32,5 @@ In Vercel, choose **Add New → Project**, import your GitHub copy and select Ga
 Push a feature branch to check its preview URL before merging. A push to the production branch publishes the site. Match the commit SHA under the deployment’s Source with `git rev-parse HEAD` for the revision you pushed. Keep `.vercel/` and local credentials out of Git.
 
 Set the language with `<html lang="en" />` in each page’s Head export.
+
+Run `pnpm build` followed by `pnpm serve` to preview the production site at http://localhost:9000.
