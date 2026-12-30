@@ -17,7 +17,7 @@
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0"
   },
-  "packageManager": "pnpm@10.34.10",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": "24.x"
   }
