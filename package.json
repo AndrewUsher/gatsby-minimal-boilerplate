@@ -1,7 +1,6 @@
 {
   "name": "gatsby-minimal-boilerplate",
   "version": "1.0.0",
-  "main": "index.js",
   "license": "MIT",
   "dependencies": {
     "gatsby": "^5.16.2",
@@ -10,12 +9,17 @@
   },
   "scripts": {
     "dev": "gatsby develop --port 3000",
-    "build": "gatsby build",
-    "lint": "eslint --fix ./src"
+    "build": "pnpm typecheck && gatsby build",
+    "lint": "eslint --fix ./src",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.17.0"
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0"
   },
   "packageManager": "pnpm@10.34.10",
   "engines": {
