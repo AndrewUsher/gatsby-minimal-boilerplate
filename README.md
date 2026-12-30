@@ -40,3 +40,9 @@ For browser tests, run `pnpm exec playwright install chromium` once, then `pnpm 
 ## Dependency maintenance
 
 Use `pnpm up` and commit `pnpm-lock.yaml` with manifest changes. Discard updates targeting the retired Yarn lockfile or the removed @drewster preset. Check `pnpm audit` against the current tree before carrying a security update forward.
+
+### Install scripts
+
+The text-only starter requires no dependency lifecycle scripts on macOS arm64 or Ubuntu x64 with Node 24. The pnpm policy in `package.json` skips Gatsby and CLI setup, polyfill notices, native fallback builds for the watcher, LMDB and msgpackr, and sharp’s binary download. The lockfile includes platform-specific prebuilt packages for the watcher and database.
+
+Image processing with sharp is outside this baseline. Before adding an image pipeline, review the installed sharp version and its install script, allow only the required packages and test a real image transform on both platforms. If native prebuilds are unavailable on another platform, review the affected fallback individually. Keep new script requests visible with `pnpm ignored-builds`.
