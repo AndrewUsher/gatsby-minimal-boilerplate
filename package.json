@@ -51,5 +51,8 @@
       "path-to-regexp@0.1.12": "0.1.13",
       "tmp@0.0.33": "0.2.7"
     }
+  },
+  "eslintConfig": {
+    "root": true
   }
 }

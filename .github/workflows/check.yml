@@ -23,3 +23,6 @@ jobs:
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm test
+      - run: pnpm test routing
+        env:
+          TEST_DEV: '1'

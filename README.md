@@ -46,3 +46,9 @@ Use `pnpm up` and commit `pnpm-lock.yaml` with manifest changes. Discard updates
 The text-only starter requires no dependency lifecycle scripts on macOS arm64 or Ubuntu x64 with Node 24. The pnpm policy in `package.json` skips Gatsby and CLI setup, polyfill notices, native fallback builds for the watcher, LMDB and msgpackr, and sharp’s binary download. The lockfile includes platform-specific prebuilt packages for the watcher and database.
 
 Image processing with sharp is outside this baseline. Before adding an image pipeline, review the installed sharp version and its install script, allow only the required packages and test a real image transform on both platforms. If native prebuilds are unavailable on another platform, review the affected fallback individually. Keep new script requests visible with `pnpm ignored-builds`.
+
+### React routing checks
+
+`pnpm test routing` uses the production build. Run `TEST_DEV=1 pnpm test routing` to repeat the same navigation on a temporary Gatsby development server at port 9300. The test starts at the 404 page, follows the home link and checks Back and Forward without a full reload.
+
+Gatsby 5 checks for a legacy `eslintConfig` before loading its bundled Flow preset. The root marker in package.json keeps that preset from breaking development builds with ESLint 10. Maintain the actual lint rules in `eslint.config.mjs` and run `pnpm lint` or `pnpm lint:fix`.
