@@ -36,3 +36,7 @@ Set the language with `<html lang="en" />` in each page’s Head export.
 Run `pnpm build` followed by `pnpm serve` to preview the production site at http://localhost:9000.
 
 For browser tests, run `pnpm exec playwright install chromium` once, then `pnpm build && pnpm test`. Playwright starts and stops the local production server.
+
+## Dependency maintenance
+
+Use `pnpm up` and commit `pnpm-lock.yaml` with manifest changes. Discard updates targeting the retired Yarn lockfile or the removed @drewster preset. Check `pnpm audit` against the current tree before carrying a security update forward.
