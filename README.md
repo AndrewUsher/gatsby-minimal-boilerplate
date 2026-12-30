@@ -34,3 +34,5 @@ Push a feature branch to check its preview URL before merging. A push to the pro
 Set the language with `<html lang="en" />` in each page’s Head export.
 
 Run `pnpm build` followed by `pnpm serve` to preview the production site at http://localhost:9000.
+
+For browser tests, run `pnpm exec playwright install chromium` once, then `pnpm build && pnpm test`. Playwright starts and stops the local production server.
