@@ -14,3 +14,5 @@ pnpm dev
 The version file selects Node 24. Corepack reads the pnpm version from `package.json`. Open [localhost:3000](http://localhost:3000) and edit `src/pages/index.tsx`. Stop the server with Ctrl+C. Run `pnpm typecheck` to check types or `pnpm build` to type-check and generate `public/`.
 
 The site is private to npm to prevent accidental publication. Remove `private` only when deliberately converting it into a distributable package.
+
+[Live demo](https://gatsby-minimal-boilerplate.vercel.app/)
