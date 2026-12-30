@@ -7,6 +7,7 @@ export default IndexPage
 
 export const Head: HeadFC = () => (
   <>
+    <html lang="en" />
     <title>Gatsby minimal boilerplate</title>
     <meta name="description" content="A minimal Gatsby starter with TypeScript, React and pnpm." />
   </>

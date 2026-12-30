@@ -30,3 +30,5 @@ The site is private to npm to prevent accidental publication. Remove `private` o
 In Vercel, choose **Add New → Project**, import your GitHub copy and select Gatsby. Use Node 24, `pnpm install --frozen-lockfile`, `pnpm build` and output directory `public`. Set the production branch to your default branch in project settings.
 
 Push a feature branch to check its preview URL before merging. A push to the production branch publishes the site. Match the commit SHA under the deployment’s Source with `git rev-parse HEAD` for the revision you pushed. Keep `.vercel/` and local credentials out of Git.
+
+Set the language with `<html lang="en" />` in each page’s Head export.
