@@ -16,3 +16,11 @@ The version file selects Node 24. Corepack reads the pnpm version from `package.
 The site is private to npm to prevent accidental publication. Remove `private` only when deliberately converting it into a distributable package.
 
 [Live demo](https://gatsby-minimal-boilerplate.vercel.app/)
+
+## Make it yours
+
+- [ ] Update the package name and version in `package.json`.
+- [ ] Replace the heading, editing hint, title and description in `src/pages/index.tsx`. Check the document language and 404 copy.
+- [ ] Retain the original MIT notice and add your own copyright notice for new work as appropriate.
+- [ ] Replace the README title and demo link, then update the GitHub About website and deployment settings.
+- [ ] Search for `gatsby-minimal-boilerplate` in tracked files and generated pages to catch leftover identifiers.
