@@ -1,7 +1,12 @@
 import type { HeadFC, PageProps } from 'gatsby'
 import * as React from 'react'
 
-const IndexPage: React.FC<PageProps> = () => <main>Hello</main>
+const IndexPage: React.FC<PageProps> = () => (
+  <main>
+    <h1>Gatsby minimal boilerplate</h1>
+    <p>Start editing <code>src/pages/index.tsx</code> to make this page yours.</p>
+  </main>
+)
 
 export default IndexPage
 
