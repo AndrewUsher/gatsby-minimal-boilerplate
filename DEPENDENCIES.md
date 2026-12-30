@@ -1,12 +1,20 @@
 # Gatsby 5.16.2 dependency review
 
-At the pnpm migration, `pnpm audit` reported 39 findings (18 high). Targeted overrides for immutable, lodash, path-to-regexp and tmp reduced that to 31 (12 high, 15 moderate, 4 low, zero critical). These are audit findings, not counts of exploitable paths. Recheck with `pnpm audit` and `pnpm why <package>` when Gatsby updates. Remove each override once its parent resolves a fixed version independently.
+When we switched to pnpm, `pnpm audit` reported 39 findings, including 18 high-severity ones. We pinned patched versions of `immutable`, `lodash`, `path-to-regexp` and `tmp` in `package.json`. That brought the count down to 31 (12 high, 15 moderate and 4 low). Neither audit reported critical findings.
+
+To check your copy, run `pnpm audit`. Use `pnpm why <package>` to see what pulled in a dependency. After a Gatsby update, check whether you can remove each override and still get a patched version in `pnpm-lock.yaml`.
+
+## Which findings affect the site?
+
+Vercel serves the static files in `public/`. The development server and build tools don't run on the live site. They still handle files and requests on your machine or in CI, so keep the development server local and check where your build inputs come from.
+
+If you add custom URL handling, user submissions or server-rendered pages, check which packages run in the browser and on the server. The audit count alone can't tell you which issues a visitor could trigger.
 
 ## Remaining high-severity findings
 
-The following paths start at [Gatsby](https://github.com/gatsbyjs/gatsby/blob/master/packages/gatsby/package.json). Patched versions require changes outside the installed parents’ dependency ranges. Review upstream releases before forcing incompatible upgrades.
+These packages come in through [Gatsby](https://github.com/gatsbyjs/gatsby/blob/master/packages/gatsby/package.json). The fixes below fall outside the version ranges their parent packages allow. Check for updates to the parent packages before adding more overrides.
 
-| Context | Dependency path | First version covering the reported high findings |
+| Where the package runs | Dependency path | First version with the high-severity fixes |
 | --- | --- | --- |
 | Local development | [webpack-dev-middleware](https://github.com/advisories/GHSA-g84c-rxfj-3j2c) | 7.4.6 |
 | GraphQL code generation | plugin-helpers → [@graphql-tools/utils](https://github.com/advisories/GHSA-7mx3-vvmw-hjmv) | 12.0.1 |
@@ -15,4 +23,10 @@ The following paths start at [Gatsby](https://github.com/gatsbyjs/gatsby/blob/ma
 | Image build | gatsby-sharp → [sharp](https://github.com/advisories/GHSA-wq5f-xc86-pv6w) | 0.35.5 |
 | URL handling | query-string → [decode-uri-component](https://github.com/advisories/GHSA-qr28-fpjm-wq7f) | 0.5.1 |
 
-The deployed site serves static output. Development middleware and build tools are not running as production servers. Keep development servers local, review untrusted build inputs and recheck client bundles when adding URL handling, user content or server-rendered routes. The starter does not process images. Review sharp before enabling image transforms.
+## Which install scripts does pnpm skip?
+
+We built and tested the starter on macOS (arm64) and Ubuntu (x64) with Node 24. Neither build needed dependency install scripts. The lockfile already includes prebuilt binaries for the file watcher and LMDB.
+
+The pnpm settings in `package.json` skip Gatsby and CLI setup scripts, polyfill notices, native builds for the watcher, LMDB and msgpackr, and the sharp binary download. Run `pnpm ignored-builds` to see which scripts pnpm blocked.
+
+If your platform lacks a prebuilt binary, check the package's build script before allowing it. The starter doesn't process images. If you add image resizing, review your version of `sharp` and its install script, allow only the scripts you need and test a resize both locally and on the build server.

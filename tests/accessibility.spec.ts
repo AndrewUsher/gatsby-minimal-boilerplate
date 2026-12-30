@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
 for (const path of ['/', '/404.html']) {
-  test(`accessibility of ${path}`, async ({ page }) => {
+  test(`axe finds no accessibility violations on ${path}`, async ({ page }) => {
     await page.goto(path)
     await expect(page.getByRole('main')).toBeVisible()
     const { violations } = await new AxeBuilder({ page }).analyze()

@@ -5,7 +5,7 @@ export default function NotFoundPage () {
   return (
     <main>
       <h1>Page not found</h1>
-      <p>We couldn’t find this page. <Link to="/">Return home</Link></p>
+      <p>Check the address or <Link to="/">go to the homepage</Link>.</p>
     </main>
   )
 }

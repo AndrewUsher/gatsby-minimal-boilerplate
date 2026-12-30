@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test'
 
-test('home content survives hydration', async ({ page, request }) => {
+test('the homepage heading is visible before and after hydration', async ({ page, request }) => {
   const errors: string[] = []
   page.on('pageerror', error => errors.push(error.message))
   const html = await (await request.get('/')).text()
