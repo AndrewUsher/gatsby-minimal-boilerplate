@@ -10,9 +10,10 @@
   "scripts": {
     "dev": "gatsby develop --port 3000",
     "build": "pnpm typecheck && gatsby build",
-    "lint": "eslint --fix ./src",
+    "lint": "eslint ./src",
     "typecheck": "tsc --noEmit",
-    "serve": "gatsby serve"
+    "serve": "gatsby serve",
+    "lint:fix": "eslint --fix ./src"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
