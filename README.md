@@ -24,3 +24,9 @@ The site is private to npm to prevent accidental publication. Remove `private` o
 - [ ] Retain the original MIT notice and add your own copyright notice for new work as appropriate.
 - [ ] Replace the README title and demo link, then update the GitHub About website and deployment settings.
 - [ ] Search for `gatsby-minimal-boilerplate` in tracked files and generated pages to catch leftover identifiers.
+
+## Deploy with Vercel
+
+In Vercel, choose **Add New → Project**, import your GitHub copy and select Gatsby. Use Node 24, `pnpm install --frozen-lockfile`, `pnpm build` and output directory `public`. Set the production branch to your default branch in project settings.
+
+Push a feature branch to check its preview URL before merging. A push to the production branch publishes the site. Match the commit SHA under the deployment’s Source with `git rev-parse HEAD` for the revision you pushed. Keep `.vercel/` and local credentials out of Git.
