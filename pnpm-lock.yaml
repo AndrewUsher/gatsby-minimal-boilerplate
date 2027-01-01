@@ -16,7 +16,7 @@ importers:
     dependencies:
       gatsby:
         specifier: ^5.16.2
-        version: 5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
+        version: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -788,8 +788,8 @@ packages:
     resolution: {integrity: sha512-9JXf7mDe1N/CHNnRaQab0b/vrrNh2kS2eKb1JQ0ahINvBvjUJ0UPTMUr4gvf9jLmJo6s9dg7VeHKCp7RKUhLSA==}
     engines: {node: '>=18.0.0 <26', parcel: 2.x}
 
-  '@gatsbyjs/reach-router@2.0.1':
-    resolution: {integrity: sha512-gmSZniS9/phwgEgpFARMpNg21PkYDZEpfgEzvkgpE/iku4uvXqCrxr86fXbTpI9mkrhKS1SCTYmLGe60VdHcdQ==}
+  '@gatsbyjs/reach-router@2.0.2':
+    resolution: {integrity: sha512-37awh/Q5MaSMdPYat9Ko7vgmkj0lI79DXFkTng98Sb3vRVe7yJ4eXdAqHZdA1iJz6uHlF4iWEaYEYnWiyqZr9w==}
     peerDependencies:
       react: 18.x
       react-dom: 18.x
@@ -1958,8 +1958,8 @@ packages:
   bare-path@3.1.3:
     resolution: {integrity: sha512-8r+FVU/o4zcFmpCDqbqAYhHHbtXPP+cyZKo7DRGRWc7OLlNs4TMaSQEpXL/sIdzyEG0M7RHw4B7xYMGrTc+qrg==}
 
-  bare-stream@2.13.4:
-    resolution: {integrity: sha512-PcrQ8lVLbiJscNm1Kez+Yp4Gy4AHGcN1lzwjvf5NybWen7VvEgUfyfnXYJ2zNqWnzOfCb1Abq6lH8ti0syQszA==}
+  bare-stream@2.13.5:
+    resolution: {integrity: sha512-4g3JkMVUSXGdmWZrEtd41zp5ovce9hxTmvq9pX8UgwOQpy1CSRM83MUtWLeB6Y2AzPQE8nR1hLLurkFBcG18HQ==}
     peerDependencies:
       bare-abort-controller: '*'
       bare-buffer: '*'
@@ -2569,8 +2569,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  electron-to-chromium@1.5.515:
-    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
+  electron-to-chromium@1.5.518:
+    resolution: {integrity: sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -3190,12 +3190,12 @@ packages:
     resolution: {integrity: sha512-T3XoZQN3txYYzKVb/cHcyZtkSb4Rk1nzJ0yApAmDVlEeYhvTMJYIKEDMOhij4oQhMr/Ldx9uRUSHpB4KvAIGxw==}
     engines: {node: '>=18.0.0 <26'}
 
-  gatsby-worker@2.16.1:
-    resolution: {integrity: sha512-A6aSo8EBBKTKU1JuxZqBvy7ZM5ybF1Qi2SCIbgJCgzU4C+DApOX1Y0TIxcOkEjUga+83BJ6Rrda9BYu6mxm/rg==}
+  gatsby-worker@2.16.2:
+    resolution: {integrity: sha512-uf8zTpXsyXpQe1FdSZwivZKY81J9Uo0WkrscYWv3VEjoT3eDQOZQ8gFnXEoJECTWHXZHx5X6jrC0ZxLY8D15yQ==}
     engines: {node: '>=18.0.0 <26'}
 
-  gatsby@5.16.2:
-    resolution: {integrity: sha512-8+1Hpz9OFsaR9gXpBr3EhpPpiGKuhbCmb4NZnUpgQjt/cqfD1xckfs41PB+beKdpHLO0jm5UEPkTAk0q45rjaQ==}
+  gatsby@5.16.5:
+    resolution: {integrity: sha512-IRKrZJp5uPNjfBunrhnbh4EVNoYtXKbOtjc3hUKtIRUejxNyKIgL8x/H6zqsjONY36THcwD1nzriFtxzfx7xNQ==}
     engines: {node: '>=18.0.0 <26'}
     hasBin: true
     peerDependencies:
@@ -4121,8 +4121,8 @@ packages:
     resolution: {integrity: sha512-jY5dPJzw6NHd/KPSfPKJ+IHoFS81/tJ43r34ZeNMXGzCOM8jwQDCD12HYayKIB6MuznrnqIYy2e891NA2g0ibA==}
     engines: {node: '>=0.10.0'}
 
-  node-releases@2.0.71:
-    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
+  node-releases@2.0.72:
+    resolution: {integrity: sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==}
     engines: {node: '>=18'}
 
   normalize-path@2.1.1:
@@ -5522,9 +5522,8 @@ packages:
     resolution: {integrity: sha512-pMZTvIkT1d+TFGvDOqodOclx0QWkkgi6Tdoa8gC8ffGAAqz9pzPTZWAybbsHHoED/ztMtkv/VoYTYyShUn81hA==}
     engines: {node: '>= 0.4.0'}
 
-  uuid@8.3.2:
-    resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
-    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+  uuid@11.1.1:
+    resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
     hasBin: true
 
   v8-compile-cache@2.4.0:
@@ -6684,7 +6683,7 @@ snapshots:
     transitivePeerDependencies:
       - '@parcel/core'
 
-  '@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       invariant: 2.2.4
       prop-types: 15.8.1
@@ -7454,10 +7453,10 @@ snapshots:
 
   '@types/yoga-layout@1.9.2': {}
 
-  '@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)':
+  '@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 5.62.0(eslint@10.17.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.79.0(eslint@10.17.0)(typescript@6.0.3)
       '@typescript-eslint/scope-manager': 5.62.0
       '@typescript-eslint/type-utils': 5.62.0(eslint@10.17.0)(typescript@6.0.3)
       '@typescript-eslint/utils': 5.62.0(eslint@10.17.0)(typescript@6.0.3)
@@ -7490,13 +7489,13 @@ snapshots:
       - supports-color
       - tsrs
 
-  '@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3)':
+  '@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/scope-manager': 5.62.0
       '@typescript-eslint/types': 5.62.0
       '@typescript-eslint/typescript-estree': 5.62.0(typescript@6.0.3)
       debug: 4.4.3
-      eslint: 10.17.0
+      eslint: 7.32.0
     optionalDependencies:
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -8016,12 +8015,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  babel-plugin-remove-graphql-queries@5.16.1(@babel/core@7.29.21)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)):
+  babel-plugin-remove-graphql-queries@5.16.1(@babel/core@7.29.21)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)):
     dependencies:
       '@babel/core': 7.29.21
       '@babel/runtime': 7.29.20
       '@babel/types': 7.29.20
-      gatsby: 5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
       gatsby-core-utils: 4.16.1
 
   babel-plugin-syntax-trailing-function-commas@7.0.0-beta.0: {}
@@ -8095,7 +8094,7 @@ snapshots:
     dependencies:
       bare-events: 2.10.3
       bare-path: 3.1.3
-      bare-stream: 2.13.4(bare-buffer@3.7.4)(bare-events@2.10.3)
+      bare-stream: 2.13.5(bare-buffer@3.7.4)(bare-events@2.10.3)
       bare-url: 2.7.0
     optionalDependencies:
       bare-buffer: 3.7.4
@@ -8105,7 +8104,7 @@ snapshots:
 
   bare-path@3.1.3: {}
 
-  bare-stream@2.13.4(bare-buffer@3.7.4)(bare-events@2.10.3):
+  bare-stream@2.13.5(bare-buffer@3.7.4)(bare-events@2.10.3):
     dependencies:
       b4a: 1.9.1
       streamx: 2.28.1
@@ -8206,8 +8205,8 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.515
-      node-releases: 2.0.71
+      electron-to-chromium: 1.5.518
+      node-releases: 2.0.72
       update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   bser@2.1.2:
@@ -8292,7 +8291,7 @@ snapshots:
   camel-case@4.1.2:
     dependencies:
       pascal-case: 3.1.2
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   camelcase@5.3.1: {}
 
@@ -8310,7 +8309,7 @@ snapshots:
   capital-case@1.0.4:
     dependencies:
       no-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
       upper-case-first: 2.0.2
 
   chalk@2.4.2:
@@ -8489,7 +8488,7 @@ snapshots:
   constant-case@3.0.4:
     dependencies:
       no-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
       upper-case: 2.0.2
 
   content-disposition@0.5.4:
@@ -8812,7 +8811,7 @@ snapshots:
   dot-case@3.0.4:
     dependencies:
       no-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   dot-prop@5.3.0:
     dependencies:
@@ -8834,7 +8833,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  electron-to-chromium@1.5.515: {}
+  electron-to-chromium@1.5.518: {}
 
   emoji-regex@8.0.0: {}
 
@@ -9054,13 +9053,13 @@ snapshots:
 
   eslint-config-react-app@6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@6.0.3))(eslint@7.32.0)(typescript@6.0.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@6.0.3))(babel-eslint@10.1.0(eslint@10.17.0))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@6.0.3))(eslint@7.32.0))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@6.0.3):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
-      '@typescript-eslint/parser': 5.62.0(eslint@10.17.0)(typescript@6.0.3)
+      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@6.0.3)
       babel-eslint: 10.1.0(eslint@10.17.0)
       confusing-browser-globals: 1.0.11
       eslint: 7.32.0
       eslint-plugin-flowtype: 5.10.0(eslint@10.17.0)
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@10.17.0)
       eslint-plugin-react: 7.37.5(eslint@10.17.0)
       eslint-plugin-react-hooks: 4.6.2(eslint@7.32.0)
@@ -9075,11 +9074,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-module-utils@2.14.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10)(eslint@10.17.0):
+  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10)(eslint@10.17.0):
     dependencies:
       debug: 3.2.7
     optionalDependencies:
-      '@typescript-eslint/parser': 5.62.0(eslint@10.17.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.79.0(eslint@10.17.0)(typescript@6.0.3)
       eslint: 10.17.0
       eslint-import-resolver-node: 0.3.10
     transitivePeerDependencies:
@@ -9091,7 +9090,7 @@ snapshots:
       lodash: 4.18.1
       string-natural-compare: 3.0.1
 
-  eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0):
+  eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0):
     dependencies:
       '@rtsao/scc': 1.1.0
       array-includes: 3.2.1
@@ -9102,7 +9101,7 @@ snapshots:
       doctrine: 2.1.0
       eslint: 10.17.0
       eslint-import-resolver-node: 0.3.10
-      eslint-module-utils: 2.14.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10)(eslint@10.17.0)
+      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10)(eslint@10.17.0)
       hasown: 2.0.4
       is-core-module: 2.19.0
       is-glob: 4.0.3
@@ -9114,7 +9113,7 @@ snapshots:
       string.prototype.trimend: 1.0.10
       tsconfig-paths: 3.15.0
     optionalDependencies:
-      '@typescript-eslint/parser': 5.62.0(eslint@10.17.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.79.0(eslint@10.17.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
@@ -9696,9 +9695,9 @@ snapshots:
       '@babel/runtime': 7.29.20
       core-js-compat: 3.31.0
 
-  gatsby-link@5.16.1(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  gatsby-link@5.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@gatsbyjs/reach-router': 2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gatsbyjs/reach-router': 2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/reach__router': 1.3.15
       gatsby-page-utils: 3.16.1
       prop-types: 15.8.1
@@ -9732,7 +9731,7 @@ snapshots:
       '@parcel/transformer-js': 2.8.3(@parcel/core@2.8.3)
       '@parcel/transformer-json': 2.8.3(@parcel/core@2.8.3)
 
-  gatsby-plugin-page-creator@5.16.1(bare-buffer@3.7.4)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0):
+  gatsby-plugin-page-creator@5.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0):
     dependencies:
       '@babel/runtime': 7.29.20
       '@babel/traverse': 7.29.20
@@ -9740,10 +9739,10 @@ snapshots:
       chokidar: 3.6.0
       fs-exists-cached: 1.0.0
       fs-extra: 11.4.1
-      gatsby: 5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
       gatsby-core-utils: 4.16.1
       gatsby-page-utils: 3.16.1
-      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0)
+      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0)
       globby: 11.1.0
       lodash: 4.18.1
     transitivePeerDependencies:
@@ -9753,7 +9752,7 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  gatsby-plugin-typescript@5.16.1(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)):
+  gatsby-plugin-typescript@5.16.1(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)):
     dependencies:
       '@babel/core': 7.29.21
       '@babel/plugin-proposal-nullish-coalescing-operator': 7.18.6(@babel/core@7.29.21)
@@ -9761,17 +9760,17 @@ snapshots:
       '@babel/plugin-proposal-optional-chaining': 7.21.0(@babel/core@7.29.21)
       '@babel/preset-typescript': 7.29.17(@babel/core@7.29.21)
       '@babel/runtime': 7.29.20
-      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))
-      gatsby: 5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
+      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-plugin-utils@4.16.1(bare-buffer@3.7.4)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0):
+  gatsby-plugin-utils@4.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0):
     dependencies:
       '@babel/runtime': 7.29.20
       fastq: 1.20.5
       fs-extra: 11.4.1
-      gatsby: 5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
+      gatsby: 5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3)
       gatsby-core-utils: 4.16.1
       gatsby-sharp: 1.16.1(bare-buffer@3.7.4)
       graphql: 16.16.0
@@ -9784,17 +9783,17 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  gatsby-react-router-scroll@6.16.1(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  gatsby-react-router-scroll@6.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.20
-      '@gatsbyjs/reach-router': 2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gatsbyjs/reach-router': 2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       prop-types: 15.8.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  gatsby-script@2.16.1(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  gatsby-script@2.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@gatsbyjs/reach-router': 2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gatsbyjs/reach-router': 2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -9806,7 +9805,7 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  gatsby-worker@2.16.1:
+  gatsby-worker@2.16.2:
     dependencies:
       '@babel/core': 7.29.21
       '@babel/runtime': 7.29.20
@@ -9815,7 +9814,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3):
+  gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3):
     dependencies:
       '@babel/code-frame': 7.29.20
       '@babel/core': 7.29.21
@@ -9827,7 +9826,7 @@ snapshots:
       '@babel/types': 7.29.20
       '@builder.io/partytown': 0.7.6
       '@expo/devcert': 1.2.2
-      '@gatsbyjs/reach-router': 2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gatsbyjs/reach-router': 2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@gatsbyjs/webpack-hot-middleware': 2.25.3
       '@graphql-codegen/add': 3.2.3(graphql@16.16.0)
       '@graphql-codegen/core': 2.6.8(graphql@16.16.0)
@@ -9843,8 +9842,8 @@ snapshots:
       '@pmmmwh/react-refresh-webpack-plugin': 0.5.17(react-refresh@0.14.2)(type-fest@0.21.3)(webpack@5.98.0(postcss@8.5.35))
       '@sigmacomputing/babel-plugin-lodash': 3.3.5
       '@types/http-proxy': 1.17.17
-      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
-      '@typescript-eslint/parser': 5.62.0(eslint@10.17.0)(typescript@6.0.3)
+      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 5.62.0(eslint@7.32.0)(typescript@6.0.3)
       '@vercel/webpack-asset-relocator-loader': 1.7.3
       acorn-loose: 8.5.2
       acorn-walk: 8.3.5
@@ -9856,7 +9855,7 @@ snapshots:
       babel-loader: 8.4.1(@babel/core@7.29.21)(webpack@5.98.0(postcss@8.5.35))
       babel-plugin-add-module-exports: 1.0.4
       babel-plugin-dynamic-import-node: 2.3.3
-      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))
+      babel-plugin-remove-graphql-queries: 5.16.1(@babel/core@7.29.21)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))
       babel-preset-gatsby: 3.16.1(@babel/core@7.29.21)(core-js@3.52.0)
       better-opn: 2.1.1
       bluebird: 3.7.2
@@ -9883,7 +9882,7 @@ snapshots:
       eslint: 7.32.0
       eslint-config-react-app: 6.0.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@6.0.3))(eslint@7.32.0)(typescript@6.0.3))(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@6.0.3))(babel-eslint@10.1.0(eslint@10.17.0))(eslint-plugin-flowtype@5.10.0(eslint@7.32.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@5.62.0(eslint@7.32.0)(typescript@6.0.3))(eslint@7.32.0))(eslint-plugin-jsx-a11y@6.10.2(eslint@7.32.0))(eslint-plugin-react-hooks@4.6.2(eslint@7.32.0))(eslint-plugin-react@7.37.5(eslint@7.32.0))(eslint@7.32.0)(typescript@6.0.3)
       eslint-plugin-flowtype: 5.10.0(eslint@10.17.0)
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@10.17.0)
       eslint-plugin-react: 7.37.5(eslint@10.17.0)
       eslint-plugin-react-hooks: 4.6.2(eslint@7.32.0)
@@ -9902,15 +9901,15 @@ snapshots:
       gatsby-core-utils: 4.16.1
       gatsby-graphiql-explorer: 3.16.1
       gatsby-legacy-polyfills: 3.16.1
-      gatsby-link: 5.16.1(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      gatsby-link: 5.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       gatsby-page-utils: 3.16.1
       gatsby-parcel-config: 1.16.1(@parcel/core@2.8.3)
-      gatsby-plugin-page-creator: 5.16.1(bare-buffer@3.7.4)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0)
-      gatsby-plugin-typescript: 5.16.1(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))
-      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.2(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0)
-      gatsby-react-router-scroll: 6.16.1(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      gatsby-script: 2.16.1(@gatsbyjs/reach-router@2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      gatsby-worker: 2.16.1
+      gatsby-plugin-page-creator: 5.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0)
+      gatsby-plugin-typescript: 5.16.1(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))
+      gatsby-plugin-utils: 4.16.1(bare-buffer@3.7.4)(gatsby@5.16.5(babel-eslint@10.1.0(eslint@10.17.0))(bare-buffer@3.7.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(type-fest@0.21.3)(typescript@6.0.3))(graphql@16.16.0)
+      gatsby-react-router-scroll: 6.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      gatsby-script: 2.16.1(@gatsbyjs/reach-router@2.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      gatsby-worker: 2.16.2
       glob: 7.2.3
       globby: 11.1.0
       got: 11.8.6
@@ -9976,7 +9975,7 @@ snapshots:
       true-case-path: 2.2.1
       type-of: 2.0.1
       url-loader: 4.1.1(file-loader@6.2.0(webpack@5.98.0(postcss@8.5.35)))(webpack@5.98.0(postcss@8.5.35))
-      uuid: 8.3.2
+      uuid: 11.1.1
       webpack: 5.98.0(postcss@8.5.35)
       webpack-dev-middleware: 5.3.4(webpack@5.98.0(postcss@8.5.35))
       webpack-merge: 5.10.0
@@ -10212,7 +10211,7 @@ snapshots:
   header-case@2.0.4:
     dependencies:
       capital-case: 1.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   hermes-estree@0.25.1: {}
 
@@ -10886,7 +10885,7 @@ snapshots:
   no-case@3.0.4:
     dependencies:
       lower-case: 2.0.2
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   node-abi@3.107.0:
     dependencies:
@@ -10925,7 +10924,7 @@ snapshots:
 
   node-object-hash@2.3.10: {}
 
-  node-releases@2.0.71: {}
+  node-releases@2.0.72: {}
 
   normalize-path@2.1.1:
     dependencies:
@@ -11078,7 +11077,7 @@ snapshots:
   param-case@3.0.4:
     dependencies:
       dot-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   parent-module@1.0.1:
     dependencies:
@@ -11102,12 +11101,12 @@ snapshots:
   pascal-case@3.1.2:
     dependencies:
       no-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   path-case@3.0.4:
     dependencies:
       dot-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   path-exists@3.0.0: {}
 
@@ -11787,7 +11786,7 @@ snapshots:
   sentence-case@3.0.4:
     dependencies:
       no-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
       upper-case-first: 2.0.2
 
   serialize-javascript@5.0.1:
@@ -11919,7 +11918,7 @@ snapshots:
   snake-case@3.0.4:
     dependencies:
       dot-case: 3.0.4
-      tslib: 2.9.1
+      tslib: 2.4.1
 
   socket.io-adapter@2.5.9:
     dependencies:
@@ -12439,7 +12438,7 @@ snapshots:
 
   utils-merge@1.0.1: {}
 
-  uuid@8.3.2: {}
+  uuid@11.1.1: {}
 
   v8-compile-cache@2.4.0: {}
 
